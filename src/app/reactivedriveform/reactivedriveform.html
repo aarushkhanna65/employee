@@ -1,0 +1,16 @@
+<p>reactivedriveform works!</p>
+
+<div>
+    <form [formGroup]="student" (ngSubmit)="myinfo(student.value)">
+        <h3>
+            First name: <input type="text" formControlName="firstname"><br>
+            Last name: <input type="text" formControlName="lastname"><br>
+           User age: <input type="text" formControlName="age"><br>
+
+           <input type="submit" value="REGISTER"
+            [disabled]="student.invalid" class="btn btn-success">
+             <input type="reset" value="RESET"
+            [disabled]="student.invalid" class="btn btn-danger">
+        </h3>
+    </form>
+</div>

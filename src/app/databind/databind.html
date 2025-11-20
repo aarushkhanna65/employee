@@ -1,0 +1,47 @@
+<br><br><br><br><br>
+<p>databind works!</p>
+
+
+<!-- <p>databind works!</p>
+<h2>{{name}}</h2>
+
+<div>
+    <input type="submit" (click)="abc()">
+</div>
+
+<div>
+    <input type="text" #uname>
+    <input type="submit" (click)="xyz(uname.value)"> -->
+<div style="text-align: center;">
+<h3>Hi my name is Aarush and i'm working in {{company}}
+    from 2020, I have good experience in {{company}}, and
+    in {{company}} I work as a software engineer
+</h3>
+
+<hr>    
+<input type="submt" class="btn btn-success" click="abc()">
+<br>
+<input type="text" #uname>
+<input type="submit" (click)="xyz(uname.value)">
+<p>My name is: {{name}}</p>
+</div>
+
+<div style="text-align: center;">
+<h3>
+principle: <input type="text" #p> <br>
+ROI: <input type="text" #r [value]="interest" disabled>
+<!-- <select (change)="loanType($event.target.value)"> -->
+    <select #loan (change)="loanType(loan.value)">
+    <option value="">Loan</option>
+    <option value="edu">education</option>
+    <option value="per">personal</option>
+    <option value="car">car</option>
+    <option value="home">home</option>
+</select>
+<br>
+time: <input type="text" #t> <br>
+total: <input type="text" [value]="total"> <br>
+emi: <input type="text" [value]="emi"> <br>
+<input type="submit" (click)="cal(p!.value,r!.value,t!.value)">
+</h3>
+</div>

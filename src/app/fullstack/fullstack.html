@@ -1,0 +1,43 @@
+
+    <div style="text-align: center;">
+        <input type="submit"
+            value="Get All Employees"
+            (click)="loadEmployees()" />
+    </div>
+    <h2>Employee List
+        <input type="text" placeholder="Enter ID" [(ngModel)]="searchId">
+        <button (click)="loadEmployeeById()">Search</button>
+    </h2>
+    <h2>Add Employee</h2>
+
+<div>
+    <input type="number" placeholder="id" [(ngModel)]="newEmp.id">
+    <input type="text" placeholder="Name" [(ngModel)]="newEmp.name">
+    <input type="number" placeholder="Age" [(ngModel)]="newEmp.age">
+    <input type="number" placeholder="Salary" [(ngModel)]="newEmp.salary">
+    <input type="text" placeholder="Designation" [(ngModel)]="newEmp.desig">
+
+    <button (click)="addEmployee()">Add</button>
+</div>
+
+<br><hr><br>
+
+
+
+    <table class="table" >
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Salary</th>
+            <th>Designation</th>
+        </tr>
+
+        <tr *ngFor="let emp of employees">
+            <td>{{emp.id}}</td>
+            <td>{{emp.name}}</td>
+            <td>{{emp.age}}</td>
+            <td>{{emp.salary}}</td>
+            <td>{{emp.desig}}</td>
+        </tr>
+    </table>

@@ -1,0 +1,54 @@
+<!-- 
+<br><br><br><br>
+<p>directives works!</p>
+
+
+<div style="text-align: center;">
+    <h3>Directive</h3>
+
+
+    <div style="text-align: center;">
+    <h3>Directive Demo</h3>
+    <div><h1>Hiiii Dev 1</h1></div>
+    <div *ngIf="false"><h1>Hiiii Dev 2</h1></div>
+    <div *ngIf="abc"><h1>Hiiii Dev 3</h1></div>
+
+    <p *ngFor="let employee of emp">
+        {{employee}}
+    </p>
+
+    <input type="text" #fruit>
+    <input type="submit" (click)="addFruit(fruit.value)">
+    <p *ngFor="let f of fruits">
+        {{f}}
+    </p>
+
+    <div [ngSwitch]="selectedColor">
+        <p *ngSwitchCase="'red'">You selected RED</p>
+        <p *ngSwitchCase="'green'">You selected GREEN</p>
+        <p *ngSwitchCase="'blue'">You selected BLUE</p>
+        <p *ngSwitchDefault>Please select a color</p>
+    </div>
+
+    <select #color (change)="selectedColor = color.value">
+        <option value="">Select Color</option>
+        <option value="red">Red</option>
+        <option value="green">Green</option>
+        <option value="blue">Blue</option>
+    </select>
+</div>
+
+</div> -->
+
+
+<div [ngClass]="{bdr:true}">
+    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Labore, ut laborum delectus rem commodi voluptatem porro amet totam vitae blanditiis eaque corporis unde voluptas temporibus inventore facere reiciendis eum minima!
+</div>
+<br>
+<div [ngClass]="{bdr:true,bg:true}">
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Possimus, repellendus maiores. Ab consequatur ratione, tempora eos quasi odio repellat tempore nisi inventore vitae dolorem sit dignissimos voluptates non eaque veritatis?
+</div>
+<br>
+<div [ngClass]="{bg:true}">
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores accusamus aspernatur odio quidem quia dolor debitis mollitia eveniet magni ullam ipsam consectetur quo, eos esse vel porro rerum optio voluptatum.
+</div>
